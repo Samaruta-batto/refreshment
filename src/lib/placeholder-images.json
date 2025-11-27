@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Elegant product packaging and textures",
+      "imageUrl": "https://images.unsplash.com/photo-1620442771385-3f531ffdb9ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9kdWN0JTIwdGV4dHVyZXxlbnwwfHx8fDE3NjQyMTYxMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product texture"
+    },
+    {
+      "id": "natraj-pan-masala",
+      "description": "Natraj Pan Masala product shot",
+      "imageUrl": "https://images.unsplash.com/photo-1664787020149-ebb836adcf3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9kdWN0JTIwcGFja2FnZXxlbnwwfHx8fDE3NjQyNDQ3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product package"
+    },
+    {
+      "id": "pan-magic-freshener",
+      "description": "Pan Magic Mouth Freshener product shot",
+      "imageUrl": "https://images.unsplash.com/photo-1664787020182-7c17ea808ae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9kdWN0JTIwcGFja2FnZXxlbnwwfHx8fDE3NjQyNDQ3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product package"
+    },
+    {
+      "id": "gulab-laccha",
+      "description": "Gulab Laccha product shot",
+      "imageUrl": "https://images.unsplash.com/photo-1706881811933-91780526cdc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9kdWN0JTIwc2FjaGV0fGVufDB8fHx8MTc2NDI0NDc3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product sachet"
+    },
+    {
+      "id": "pan-magic-premium",
+      "description": "Pan Magic Premium Freshener product shot",
+      "imageUrl": "https://images.unsplash.com/photo-1632763358277-0d1a9bd1cbc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9kdWN0JTIwY2FufGVufDB8fHx8MTc2NDI0NDc3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product can"
+    },
+    {
+      "id": "gallery-plant-1",
+      "description": "Manufacturing plant interior",
+      "imageUrl": "https://images.unsplash.com/photo-1699221956417-eeaca01d9e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYWN0b3J5JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY0MjQ0NzcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "factory interior"
+    },
+    {
+      "id": "gallery-plant-2",
+      "description": "Automated processing machine",
+      "imageUrl": "https://images.unsplash.com/photo-1574087631700-abf928509b80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmR1c3RyaWFsJTIwbWFjaGluZXxlbnwwfHx8fDE3NjQxNDIzMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial machine"
+    },
+    {
+      "id": "gallery-product-1",
+      "description": "High-resolution product shot of Natraj Pan Masala",
+      "imageUrl": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9kdWN0JTIwcGhvdG9ncmFwaHl8ZW58MHx8fHwxNzY0MjEwNjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product photography"
+    },
+    {
+      "id": "gallery-product-2",
+      "description": "Packaging close-up of Pan Magic",
+      "imageUrl": "https://images.unsplash.com/photo-1595246135406-803418233494?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwYWNrYWdpbmclMjBkZXNpZ258ZW58MHx8fHwxNzY0MjQ0NzcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "packaging design"
+    },
+    {
+      "id": "gallery-legacy-1",
+      "description": "Vintage photo representing legacy",
+      "imageUrl": "https://images.unsplash.com/photo-1643888056839-f86c616c1557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aW50YWdlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY0MTYxODkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage portrait"
+    },
+    {
+      "id": "gallery-team-1",
+      "description": "Group photo of the leadership team",
+      "imageUrl": "https://images.unsplash.com/photo-1538688423619-a81d3f23454b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3Jwb3JhdGUlMjB0ZWFtfGVufDB8fHx8MTc2NDE2MTg5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate team"
+    },
+    {
+      "id": "legacy-gen1",
+      "description": "Portrait of Shri Chhangamal Jain",
+      "imageUrl": "https://images.unsplash.com/photo-1523278669709-c05da80b6a65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b2xkJTIwbWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY0MjQxNzk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old man portrait"
+    },
+    {
+      "id": "legacy-gen2",
+      "description": "Portrait of Shri Vinod Kumar Jain & Shri Ajay Kumar Jain",
+      "imageUrl": "https://images.unsplash.com/photo-1635046778483-c190a4bb49c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtZW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQyNDQ3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "men portrait"
+    },
+    {
+      "id": "legacy-gen3",
+      "description": "Portrait of Shri Rohan Jain & Shri Prashu Jain",
+      "imageUrl": "https://images.unsplash.com/photo-1641288883869-c463bc6c2a58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMG1lbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDI0NDc3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young men portrait"
+    }
+  ]
 }
